@@ -1,0 +1,31 @@
+name: link_preview_engine
+description: >
+  A Flutter link preview engine with OpenGraph/Twitter Card extraction,
+  intelligent image ranking, URL normalization, typed JSON-LD structured
+  data (Article/Product/Recipe/VideoObject), and a pluggable cache layer.
+version: 0.1.0
+homepage: https://github.com/pramek008/link_preview_engine
+repository: https://github.com/pramek008/link_preview_engine
+
+environment:
+  sdk: ^3.9.2
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.3.2
+  html: ^0.15.4
+  equatable: ^2.0.5
+  meta: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mocktail: ^1.0.4
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+flutter:
